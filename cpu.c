@@ -36,7 +36,6 @@ void fetch(CPU *cpu)
     if (cpu->stat != AOK) return;
     cpu->icode = (int)(byte0 >> 4);
     cpu->ifun = (int)(byte0 & 15);
-
     cpu->rA = RNONE;
     cpu->rB = RNONE;
     cpu->valC = 0;
